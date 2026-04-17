@@ -1,0 +1,1 @@
+give @s minecraft:golden_sword{display:{Name:'{"text":"Gate","color":"gold","italic":false}'},Enchantments:[{id:"minecraft:knockback",lvl:10}],HideFlags:5,Unbreakable:1,Custom:197,CustomModelData:827373}

@@ -1,0 +1,24 @@
+{
+    "values":[
+        "zombie",
+        "zombie_villager",
+        "drowned",
+        "husk",
+        "phantom",
+        "skeleton_horse",
+        "stray",
+        "wither",
+        "wither_skeleton",
+        "zombified_piglin",
+        "cat",
+        "cow",
+        "pig",
+        "piglin",
+        "pillager",
+        "illusioner",
+        "ravager",
+        "iron_golem",
+        "vindicator",
+        "player"
+    ]
+}

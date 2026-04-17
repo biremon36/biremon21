@@ -1,0 +1,1 @@
+give @s carrot_on_a_stick{CustomModelData:882, Unbreakable:1b,display:{Name:'[{"text":"Linear","italic":false,"color":"dark_purple"}]',Lore:['[{"text":"Gate of Babylon","italic":false,"color":"gold"}]']}}

@@ -1,0 +1,15 @@
+{
+    "values":[
+        "zombie",
+        "zombie_villager",
+        "drowned",
+        "husk",
+        "phantom",
+        "skeleton",
+        "skeleton_horse",
+        "stray",
+        "wither",
+        "wither_skeleton",
+        "zombified_piglin"
+    ]
+}
