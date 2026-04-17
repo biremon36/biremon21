@@ -1,0 +1,16 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "type": "minecraft:player",
+    "equipment": {
+      "chest": {
+        "nbt": "{CustomModelData:5}",
+        "items": [
+          "minecraft:netherite_chestplate"
+        ]
+
+      }
+    }
+  }
+}

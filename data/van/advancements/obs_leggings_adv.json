@@ -1,0 +1,13 @@
+{
+    "criteria": {
+        "obs_chestUnlocked":{
+            "trigger":"minecraft:recipe_unlocked",
+            "conditions":{
+                "recipe":"van:obs_leggings"
+            }
+        }
+    },
+    "rewards":{
+        "function":"van:crafted/obs_leggings"
+    }
+}

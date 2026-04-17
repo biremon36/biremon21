@@ -1,0 +1,13 @@
+{
+    "criteria": {
+        "obs_helmUnlocked":{
+            "trigger":"minecraft:recipe_unlocked",
+            "conditions":{
+                "recipe":"van:obs_boots"
+            }
+        }
+    },
+    "rewards":{
+        "function":"van:crafted/obs_boots"
+    }
+}
